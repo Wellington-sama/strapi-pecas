@@ -1,0 +1,111 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pecas",
+  "info": {
+    "singularName": "peca",
+    "pluralName": "pecas",
+    "displayName": "Peça"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "SKU": {
+      "type": "uid",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "Nome": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "required": true
+    },
+    "Descricao": {
+      "type": "text",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "Categoria": {
+      "type": "enumeration",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "enum": [
+        "Motor",
+        "Transmissão",
+        "Freio",
+        "Suspensão",
+        "Direção",
+        "Elétrica",
+        "Arrefecimento",
+        "Combustível",
+        "Lubrificação",
+        "Eixo / Rodagem",
+        "Pneus",
+        "Carroceria",
+        "Cabine / Interior",
+        "Ferramentas",
+        "Acessórios",
+        "Hidráulico / Ar",
+        "Filtros",
+        "Outros"
+      ]
+    },
+    "Unidade": {
+      "type": "enumeration",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "enum": [
+        "pc",
+        "cx",
+        "kg",
+        "m"
+      ]
+    },
+    "EstoqueMinimo": {
+      "type": "decimal",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "EstoqueMaximo": {
+      "type": "decimal",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "Ativo": {
+      "type": "boolean",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "default": true
+    }
+  }
+}
